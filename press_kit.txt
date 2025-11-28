@@ -1,0 +1,19 @@
+REINO DA ALIANCI.A – PRESS KIT
+
+Resumo:
+O RPG VINEL AAA definitivo, multiplataforma, com 23 mundos, multiplayer, mobile, bosses, magias, pets, ultimate, clima dinâmico, site, trailer, manuais e servidor real.
+
+Destaques:
+- 23 mundos, bosses lendários, magias, pets, ultimate
+- Mobile, PC, Web, APK, multiplayer real e simulado
+- Site oficial, trailer, manuais, servidor Node.js
+- Design premium, expansível, pronto para publicação
+
+Imagens:
+- assets/ui/title.png
+- assets/ui/aliancia_logo.png
+- assets/sprites/player_default.png
+- assets/tiles/tileset.png
+
+Contato:
+contato@aliancia.com

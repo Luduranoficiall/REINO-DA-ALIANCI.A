@@ -1,0 +1,56 @@
+GAME DESIGN DOCUMENT (GDD) — COMPLETO
+
+1. Visão Geral
+Título: REINO DA ALIANCI.A
+Gênero: Ação, Plataforma, RPG
+Câmera: 2D Side-Scroll
+Engine: Love2D (Lua)
+
+2. Mecânicas Principais
+• Movimento lateral
+• Pulo
+• Queda
+• Colisões
+• Pular em inimigos = dano
+• Plataformas móveis
+• NPCs interativos
+• Portais entre fases
+• Sistema de diálogos
+• Save automático
+• Fases sequenciais até zerar
+
+3. Estrutura das Fases
+5 fases + boss final:
+Vale (Tutorial)
+Ruínas (Puzzle – Orbes)
+Montanhas (Inimigos voadores)
+Cidade de Cristal (Pilares)
+Torre (Parcial)
+Boss (Final)
+
+4. Progresso do Jogador
+• Vida aumenta com o jogo
+• XP aumenta conforme inimigos derrotados
+• Fases desbloqueadas conforme progresso
+
+5. Inimigos
+3 tipos:
+Sentinelas
+Corruptos
+Chefão
+
+6. HUD
+• HP
+• Moedas
+• Fase
+• Objetivo atual
+
+7. Controles
+PC:
+• ← / → : mover
+• Espaço: pular
+• E: interagir
+• Enter: diálogo
+
+8. Narrativa
+Baseada no conflito entre Infinito Azul e Infinito Corrupto.

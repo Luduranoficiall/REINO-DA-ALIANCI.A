@@ -1,0 +1,34 @@
+body {
+    background: #0a0f2d;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(180deg,#0d1b4f,#152a7a);
+}
+
+h1 {
+    font-size: 60px;
+    color: #4ecbff;
+    text-shadow: 0 0 20px #4ecbff;
+}
+
+.about, .worlds, .trailer {
+    padding: 40px;
+}
+
+ul li {
+    margin: 10px 0;
+    font-size: 22px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+}

@@ -1,0 +1,11 @@
+PROMPT LOGO:
+Logo for the videogame “REINO DA ALIANCI.A”. Style: magical, crystalline, blue neon energy. The infinity symbol (∞) must be central, glowing. Typography: fantasy + futuristic, sharp edges. Add subtle aura, light particles, mystical runes. Ultra-detailed, 4K, professional game title logo.
+
+PROMPT CAPA:
+Epic cover art for a 2D Action RPG platformer game titled 'REINO DA ALIANCI.A'. A blue glowing hero stands on a cliff holding the infinite symbol (∞) made of energy. Crystal towers and floating platforms in the background. A massive shadow shaped like the corrupted infinity looms behind. Lighting: neon blue + purple. Style: Nintendo Switch cover, Zelda BOTW + Hollow Knight + Ori and the Blind Forest. Highly detailed, dramatic, magical, cinematic composition.
+
+PROMPT SPRITES PLAYER:
+Pixel art sprite sheet of a blue glowing hero with the infinity symbol (∞) on his chest. Actions: idle, run, jump, fall, attack, hit, victory. Style: Super Mario RPG + Hollow Knight + Celeste. 8-direction lighting, soft gradients, magical effects.
+
+PROMPT SPRITES BOSS:
+Large boss sprite, three transformation phases. 1: Blue titan with cracked energy lines. 2: Corrupted purple-energy demon. 3: Monstrous infinite shadow beast with glowing red eyes. Style: Hollow Knight boss + Dead Cells + Ori bosses. Smooth animations, particle effects.
